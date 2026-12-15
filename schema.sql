@@ -1,0 +1,11 @@
+DROP DATABASE IF EXISTS skillnest;
+CREATE DATABASE skillnest;
+USE skillnest;
+
+
+CREATE TABLE categories (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL UNIQUE,
+    description TEXT NULL,
+    date_creation DATETIME DEFAULT CURRENT_TIMESTAMP
+);
