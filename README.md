@@ -117,4 +117,4 @@ DESCRIBE courses;
 
 ## Auteur
 
-* **[Yassine Borak]** — Développeur Fullstack.
+* **Yassine Borak** — Développeur Fullstack.
